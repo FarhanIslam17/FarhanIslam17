@@ -34,7 +34,7 @@
 
 <br>
 
-[Resume](https://farhanislam17.github.io/Farhan_Islam_Resume.pdf)
+[Resume](https://farhanislam17.github.io/Farhan_Islam_Resume.pdf?v=2026-12-08-master)
 
 ## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="100px"> </picture> Connect with me
 
